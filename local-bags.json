@@ -20,5 +20,16 @@
     "address": "Metropolitan Ave, Brooklyn, NY",
     "video": "videos/IMG_5420.mp4",
     "image": "videos/IMG_5420.jpg"
+  },
+  {
+    "id": "local-5541",
+    "title": "5541",
+    "date": "2026-12-01",
+    "time": "06:45",
+    "lat": 40.7259,
+    "lon": -73.9975,
+    "address": "NoHo, Manhattan, NY",
+    "video": "videos/IMG_5541.mp4",
+    "image": "videos/IMG_5541.jpg"
   }
 ]
