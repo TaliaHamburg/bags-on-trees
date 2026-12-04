@@ -31,5 +31,16 @@
     "address": "NoHo, Manhattan, NY",
     "video": "videos/IMG_5541.mp4",
     "image": "videos/IMG_5541.jpg"
+  },
+  {
+    "id": "local-5549",
+    "title": "5549",
+    "date": "2026-12-03",
+    "time": "19:08",
+    "lat": 40.714,
+    "lon": -73.9508,
+    "address": "Metropolitan Ave, Brooklyn, NY",
+    "video": "videos/IMG_5549.mp4",
+    "image": "videos/IMG_5549.jpg"
   }
 ]
