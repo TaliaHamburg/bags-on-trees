@@ -42,5 +42,16 @@
     "address": "Metropolitan Ave, Brooklyn, NY",
     "video": "videos/IMG_5549.mp4",
     "image": "videos/IMG_5549.jpg"
+  },
+  {
+    "id": "local-5565",
+    "title": "5565",
+    "date": "2026-12-06",
+    "time": "00:27",
+    "lat": 40.7478,
+    "lon": -73.9968,
+    "address": "Chelsea, Manhattan, NY",
+    "video": "videos/IMG_5565.mp4",
+    "image": "videos/IMG_5565.jpg"
   }
 ]
