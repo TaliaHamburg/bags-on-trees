@@ -53,5 +53,16 @@
     "address": "Chelsea, Manhattan, NY",
     "video": "videos/IMG_5565.mp4",
     "image": "videos/IMG_5565.jpg"
+  },
+  {
+    "id": "local-5568",
+    "title": "5568",
+    "date": "2026-12-09",
+    "time": "07:38",
+    "lat": 40.6884,
+    "lon": -73.9839,
+    "address": "Boerum Hill, Brooklyn, NY",
+    "video": "videos/IMG_5568.mp4",
+    "image": "videos/IMG_5568.jpg"
   }
 ]
