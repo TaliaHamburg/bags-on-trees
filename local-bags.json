@@ -64,5 +64,16 @@
     "address": "Boerum Hill, Brooklyn, NY",
     "video": "videos/IMG_5568.mp4",
     "image": "videos/IMG_5568.jpg"
+  },
+  {
+    "id": "local-5585",
+    "title": "5585",
+    "date": "2026-12-12",
+    "time": "16:06",
+    "lat": 40.717,
+    "lon": -73.9579,
+    "address": "Williamsburg, Brooklyn, NY",
+    "video": "videos/IMG_5585.mp4",
+    "image": "videos/IMG_5585.jpg"
   }
 ]
