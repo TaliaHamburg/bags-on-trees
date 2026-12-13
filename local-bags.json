@@ -17,9 +17,11 @@
     "time": "22:09",
     "lat": 40.7142,
     "lon": -73.9509,
-    "address": "Metropolitan Ave, Brooklyn, NY",
+    "address": "539 Metropolitan Ave, Brooklyn, NY",
     "video": "videos/IMG_5420.mp4",
-    "image": "videos/IMG_5420.jpg"
+    "image": "videos/IMG_5420.jpg",
+    "tree": "Japanese zelkova",
+    "tree_id": "79453"
   },
   {
     "id": "local-5541",
@@ -28,9 +30,11 @@
     "time": "06:45",
     "lat": 40.7259,
     "lon": -73.9975,
-    "address": "NoHo, Manhattan, NY",
+    "address": "178 Mercer St, New York, NY",
     "video": "videos/IMG_5541.mp4",
-    "image": "videos/IMG_5541.jpg"
+    "image": "videos/IMG_5541.jpg",
+    "tree": "pin oak",
+    "tree_id": "432370"
   },
   {
     "id": "local-5549",
@@ -39,9 +43,11 @@
     "time": "19:08",
     "lat": 40.714,
     "lon": -73.9508,
-    "address": "Metropolitan Ave, Brooklyn, NY",
+    "address": "542 Metropolitan Ave, Brooklyn, NY",
     "video": "videos/IMG_5549.mp4",
-    "image": "videos/IMG_5549.jpg"
+    "image": "videos/IMG_5549.jpg",
+    "tree": "swamp white oak",
+    "tree_id": "79493"
   },
   {
     "id": "local-5565",
@@ -50,9 +56,11 @@
     "time": "00:27",
     "lat": 40.7478,
     "lon": -73.9968,
-    "address": "Chelsea, Manhattan, NY",
+    "address": "256 W 27th St, New York, NY",
     "video": "videos/IMG_5565.mp4",
-    "image": "videos/IMG_5565.jpg"
+    "image": "videos/IMG_5565.jpg",
+    "tree": "London planetree",
+    "tree_id": "182495"
   },
   {
     "id": "local-5568",
@@ -61,9 +69,11 @@
     "time": "07:38",
     "lat": 40.6884,
     "lon": -73.9839,
-    "address": "Boerum Hill, Brooklyn, NY",
+    "address": "245 Schermerhorn St, Brooklyn, NY",
     "video": "videos/IMG_5568.mp4",
-    "image": "videos/IMG_5568.jpg"
+    "image": "videos/IMG_5568.jpg",
+    "tree": "swamp white oak",
+    "tree_id": "37420"
   },
   {
     "id": "local-5585",
@@ -72,8 +82,10 @@
     "time": "16:06",
     "lat": 40.717,
     "lon": -73.9579,
-    "address": "Williamsburg, Brooklyn, NY",
+    "address": "161 N 6th St, Brooklyn, NY",
     "video": "videos/IMG_5585.mp4",
-    "image": "videos/IMG_5585.jpg"
+    "image": "videos/IMG_5585.jpg",
+    "tree": "silver linden",
+    "tree_id": "61344"
   }
 ]
